@@ -1,0 +1,286 @@
+<mxfile host="Electron" agent="ChatGPT">
+  <diagram id="racefacer-dw-uml" name="RaceFacer DW Physical UML">
+    <mxGraphModel dx="1519" dy="754" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1290" pageHeight="1090" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="head1" parent="1" style="text;html=1;whiteSpace=wrap;align=left;fontSize=12;fontStyle=1;fontColor=#64748b;" value="DIMENSIONS" vertex="1">
+          <mxGeometry height="18" width="150" x="25" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="head2" parent="1" style="text;html=1;whiteSpace=wrap;align=left;fontSize=12;fontStyle=1;fontColor=#64748b;" value="FACT TABLES" vertex="1">
+          <mxGeometry height="18" width="150" x="408" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="head3" parent="1" style="text;html=1;whiteSpace=wrap;align=left;fontSize=12;fontStyle=1;fontColor=#64748b;" value="DIMENSIONS" vertex="1">
+          <mxGeometry height="18" width="150" x="914" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDriver" parent="1" style="swimlane;html=1;startSize=48;horizontal=1;rounded=0;shadow=0;strokeColor=#4779b7;fillColor=#dceafb;swimlaneFillColor=#ffffff;collapsible=0;container=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;fontColor=#17324a;spacingTop=4;" value="&amp;laquo;table&amp;raquo;&lt;br&gt;&lt;b&gt;DimDriver&lt;/b&gt;" vertex="1">
+          <mxGeometry height="283" width="300" x="24" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDriver_r0" parent="DimDriver" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#236b55;&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; DriverKey : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDriver_r1" parent="DimDriver" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;UQ&lt;/b&gt;&lt;/span&gt; &amp;nbsp; DriverID : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDriver_r2" parent="DimDriver" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; LicenceID : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDriver_r3" parent="DimDriver" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; FirstName : &lt;span style=&quot;color:#586575&quot;&gt;varchar(80)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDriver_r4" parent="DimDriver" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; LastName : &lt;span style=&quot;color:#586575&quot;&gt;varchar(80)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDriver_r5" parent="DimDriver" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; DateOfBirth : &lt;span style=&quot;color:#586575&quot;&gt;date&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDriver_r6" parent="DimDriver" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; Country : &lt;span style=&quot;color:#586575&quot;&gt;varchar(60)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDriver_r7" parent="DimDriver" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; City : &lt;span style=&quot;color:#586575&quot;&gt;varchar(60)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDriver_r8" parent="DimDriver" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; Category : &lt;span style=&quot;color:#586575&quot;&gt;varchar(20)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="DimTrack" parent="1" style="swimlane;html=1;startSize=48;horizontal=1;rounded=0;shadow=0;strokeColor=#4779b7;fillColor=#dceafb;swimlaneFillColor=#ffffff;collapsible=0;container=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;fontColor=#17324a;spacingTop=4;" value="&amp;laquo;table&amp;raquo;&lt;br&gt;&lt;b&gt;DimTrack&lt;/b&gt;" vertex="1">
+          <mxGeometry height="179" width="300" x="24" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="DimTrack_r0" parent="DimTrack" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#236b55;&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; TrackKey : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="DimTrack_r1" parent="DimTrack" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;UQ&lt;/b&gt;&lt;/span&gt; &amp;nbsp; TrackID : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="DimTrack_r2" parent="DimTrack" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; TrackName : &lt;span style=&quot;color:#586575&quot;&gt;varchar(100)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="DimTrack_r3" parent="DimTrack" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; Country : &lt;span style=&quot;color:#586575&quot;&gt;varchar(60)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="DimTrack_r4" parent="DimTrack" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; City : &lt;span style=&quot;color:#586575&quot;&gt;varchar(60)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="DimKart" parent="1" style="swimlane;html=1;startSize=48;horizontal=1;rounded=0;shadow=0;strokeColor=#4779b7;fillColor=#dceafb;swimlaneFillColor=#ffffff;collapsible=0;container=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;fontColor=#17324a;spacingTop=4;" value="&amp;laquo;table&amp;raquo;&lt;br&gt;&lt;b&gt;DimKart&lt;/b&gt;" vertex="1">
+          <mxGeometry height="153" width="300" x="24" y="574" as="geometry" />
+        </mxCell>
+        <mxCell id="DimKart_r0" parent="DimKart" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#236b55;&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; KartKey : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="DimKart_r1" parent="DimKart" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;UQ&lt;/b&gt;&lt;/span&gt; &amp;nbsp; KartID : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="DimKart_r2" parent="DimKart" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; HorsePower : &lt;span style=&quot;color:#586575&quot;&gt;decimal(5,2)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="DimKart_r3" parent="DimKart" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; EngineCapacity : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="295" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="FactDriverSession" parent="1" style="swimlane;html=1;startSize=48;horizontal=1;rounded=0;shadow=0;strokeColor=#2f8666;fillColor=#d9f0e2;swimlaneFillColor=#ffffff;collapsible=0;container=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;fontColor=#17324a;spacingTop=4;" value="&amp;laquo;table&amp;raquo;&lt;br&gt;&lt;b&gt;FactDriverSession&lt;/b&gt;" vertex="1">
+          <mxGeometry height="361" width="380" x="407" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="FactDriverSession_r0" parent="FactDriverSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#236b55;&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; DriverSessionFactKey : &lt;span style=&quot;color:#586575&quot;&gt;bigint&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="FactDriverSession_r1" parent="FactDriverSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; DriverKey : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="FactDriverSession_r2" parent="FactDriverSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; SessionKey : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="FactDriverSession_r3" parent="FactDriverSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; TrackKey : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="FactDriverSession_r4" parent="FactDriverSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; KartKey : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="FactDriverSession_r5" parent="FactDriverSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; KartClassKey : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="FactDriverSession_r6" parent="FactDriverSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; DateKey : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="FactDriverSession_r7" parent="FactDriverSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; BestLapSeconds : &lt;span style=&quot;color:#586575&quot;&gt;decimal(6,3)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="FactDriverSession_r8" parent="FactDriverSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; Position : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="FactDriverSession_r9" parent="FactDriverSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; CompletedLaps : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="FactDriverSession_r10" parent="FactDriverSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; GapToLeaderSeconds : &lt;span style=&quot;color:#586575&quot;&gt;decimal(6,3)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="FactDriverSession_r11" parent="FactDriverSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; ParticipationCount : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="336" as="geometry" />
+        </mxCell>
+        <mxCell id="FactKartingProduct" parent="1" style="swimlane;html=1;startSize=48;horizontal=1;rounded=0;shadow=0;strokeColor=#2f8666;fillColor=#d9f0e2;swimlaneFillColor=#ffffff;collapsible=0;container=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;fontColor=#17324a;spacingTop=4;" value="&amp;laquo;table&amp;raquo;&lt;br&gt;&lt;b&gt;FactKartingProduct&lt;/b&gt;" vertex="1">
+          <mxGeometry height="205" width="380" x="407" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="FactKartingProduct_r0" parent="FactKartingProduct" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#236b55;&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; ProductFactKey : &lt;span style=&quot;color:#586575&quot;&gt;bigint&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="FactKartingProduct_r1" parent="FactKartingProduct" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;UQ&lt;/b&gt;&lt;/span&gt; &amp;nbsp; ProductID : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="FactKartingProduct_r2" parent="FactKartingProduct" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; KartClassKey : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="FactKartingProduct_r3" parent="FactKartingProduct" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; DurationMinutes : &lt;span style=&quot;color:#586575&quot;&gt;decimal(9,2)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="FactKartingProduct_r4" parent="FactKartingProduct" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; Price : &lt;span style=&quot;color:#586575&quot;&gt;decimal(8,2)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="FactKartingProduct_r5" parent="FactKartingProduct" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; ProductCount : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="DimSession" parent="1" style="swimlane;html=1;startSize=48;horizontal=1;rounded=0;shadow=0;strokeColor=#4779b7;fillColor=#dceafb;swimlaneFillColor=#ffffff;collapsible=0;container=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;fontColor=#17324a;spacingTop=4;" value="&amp;laquo;table&amp;raquo;&lt;br&gt;&lt;b&gt;DimSession&lt;/b&gt;" vertex="1">
+          <mxGeometry height="153" width="315" x="914" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="DimSession_r0" parent="DimSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#236b55;&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; SessionKey : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="310" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="DimSession_r1" parent="DimSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;UQ&lt;/b&gt;&lt;/span&gt; &amp;nbsp; SessionID : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="310" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="DimSession_r2" parent="DimSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; SessionTime : &lt;span style=&quot;color:#586575&quot;&gt;time&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="310" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="DimSession_r3" parent="DimSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; SessionHour : &lt;span style=&quot;color:#586575&quot;&gt;tinyint&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="310" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDate" parent="1" style="swimlane;html=1;startSize=48;horizontal=1;rounded=0;shadow=0;strokeColor=#4779b7;fillColor=#dceafb;swimlaneFillColor=#ffffff;collapsible=0;container=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;fontColor=#17324a;spacingTop=4;" value="&amp;laquo;table&amp;raquo;&lt;br&gt;&lt;b&gt;DimDate&lt;/b&gt;" vertex="1">
+          <mxGeometry height="231" width="315" x="918" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDate_r0" parent="DimDate" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#236b55;&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; DateKey : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="310" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDate_r1" parent="DimDate" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;UQ&lt;/b&gt;&lt;/span&gt; &amp;nbsp; FullDate : &lt;span style=&quot;color:#586575&quot;&gt;date&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="310" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDate_r2" parent="DimDate" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; DayOfMonth : &lt;span style=&quot;color:#586575&quot;&gt;tinyint&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="310" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDate_r3" parent="DimDate" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; MonthNumber : &lt;span style=&quot;color:#586575&quot;&gt;tinyint&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="310" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDate_r4" parent="DimDate" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; MonthName : &lt;span style=&quot;color:#586575&quot;&gt;varchar(15)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="310" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDate_r5" parent="DimDate" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; QuarterNumber : &lt;span style=&quot;color:#586575&quot;&gt;tinyint&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="310" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="DimDate_r6" parent="DimDate" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; YearNumber : &lt;span style=&quot;color:#586575&quot;&gt;smallint&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="310" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="DimKartClass" parent="1" style="swimlane;html=1;startSize=48;horizontal=1;rounded=0;shadow=0;strokeColor=#4779b7;fillColor=#dceafb;swimlaneFillColor=#ffffff;collapsible=0;container=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;fontColor=#17324a;spacingTop=4;" value="&amp;laquo;table&amp;raquo;&lt;br&gt;&lt;b&gt;DimKartClass&lt;/b&gt;" vertex="1">
+          <mxGeometry height="101" width="315" x="914" y="611" as="geometry" />
+        </mxCell>
+        <mxCell id="DimKartClass_r0" parent="DimKartClass" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#236b55;&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; KartClassKey : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="310" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="DimKartClass_r1" parent="DimKartClass" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;UQ&lt;/b&gt;&lt;/span&gt; &amp;nbsp; ClassName : &lt;span style=&quot;color:#586575&quot;&gt;varchar(50)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="310" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#788a9b;strokeWidth=1.6;fontSize=10;fontColor=#425268;labelBackgroundColor=#ffffff;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FactDriverSession_r1" value="1  →  0..*">
+          <mxGeometry relative="1" x="0.0047" as="geometry">
+            <mxPoint x="320" y="90" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="DimTrack" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#788a9b;strokeWidth=1.6;fontSize=10;fontColor=#425268;labelBackgroundColor=#ffffff;" target="FactDriverSession" value="1  →  0..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="DimTrack" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#788a9b;strokeWidth=1.6;fontSize=10;fontColor=#425268;labelBackgroundColor=#ffffff;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FactSession_r2" value="1  →  0..*">
+          <mxGeometry relative="1" x="0.0579" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#788a9b;strokeWidth=1.6;fontSize=10;fontColor=#425268;labelBackgroundColor=#ffffff;" target="FactDriverSession" value="1  →  0..*">
+          <mxGeometry relative="1" x="0.0469" as="geometry">
+            <Array as="points">
+              <mxPoint x="324" y="640" />
+              <mxPoint x="380" y="640" />
+              <mxPoint x="380" y="200.5" />
+            </Array>
+            <mxPoint x="324" y="640" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="DimSession" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#788a9b;strokeWidth=1.6;fontSize=10;fontColor=#425268;labelBackgroundColor=#ffffff;" target="FactDriverSession" value="1  →  0..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="DimSession" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#788a9b;strokeWidth=1.6;fontSize=10;fontColor=#425268;labelBackgroundColor=#ffffff;" target="FactSession" value="1  →  0..*">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="820" y="104.5" />
+              <mxPoint x="820" y="633.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="DimDate" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#788a9b;strokeWidth=1.6;fontSize=10;fontColor=#425268;labelBackgroundColor=#ffffff;" target="FactDriverSession" value="1  →  0..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="FactSession" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#788a9b;strokeWidth=1.6;fontSize=10;fontColor=#425268;labelBackgroundColor=#ffffff;" value="1  →  0..*">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="918" y="415.5" as="sourcePoint" />
+            <mxPoint x="596.9999999999998" y="555" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="DimKartClass" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#788a9b;strokeWidth=1.6;fontSize=10;fontColor=#425268;labelBackgroundColor=#ffffff;" target="FactDriverSession" value="1  →  0..*">
+          <mxGeometry relative="1" x="-0.0376" as="geometry">
+            <Array as="points">
+              <mxPoint x="1071.5" y="500" />
+              <mxPoint x="570" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="DimKartClass" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#788a9b;strokeWidth=1.6;fontSize=10;fontColor=#425268;labelBackgroundColor=#ffffff;" target="FactKartingProduct" value="1  →  0..*">
+          <mxGeometry relative="1" x="0.1725" as="geometry">
+            <Array as="points">
+              <mxPoint x="1071.5" y="800" />
+              <mxPoint x="1070" y="800" />
+              <mxPoint x="1070" y="937.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3GwFF1pyhXa2FQ9mVVIz-1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#788a9b;strokeWidth=1.6;fontSize=10;fontColor=#425268;labelBackgroundColor=#ffffff;" target="FactSession" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="810" y="415.5" />
+              <mxPoint x="810" y="555" />
+            </Array>
+            <mxPoint x="918" y="415.5" as="sourcePoint" />
+            <mxPoint x="596.9999999999998" y="555" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FactSession" parent="1" style="swimlane;html=1;startSize=48;horizontal=1;rounded=0;shadow=0;strokeColor=#2f8666;fillColor=#d9f0e2;swimlaneFillColor=#ffffff;collapsible=0;container=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;fontColor=#17324a;spacingTop=4;" value="&amp;laquo;table&amp;raquo;&lt;br&gt;&lt;b&gt;FactSession&lt;/b&gt;" vertex="1">
+          <mxGeometry height="257" width="380" x="420" y="522" as="geometry" />
+        </mxCell>
+        <mxCell id="FactSession_r0" parent="FactSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#236b55;&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; SessionFactKey : &lt;span style=&quot;color:#586575&quot;&gt;bigint&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="FactSession_r1" parent="FactSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; SessionKey : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="FactSession_r2" parent="FactSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; TrackKey : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="FactSession_r3" parent="FactSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/span&gt; &amp;nbsp; DateKey : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="FactSession_r4" parent="FactSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; ParticipantCount : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="FactSession_r5" parent="FactSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; TotalCompletedLaps : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="FactSession_r6" parent="FactSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; FastestLapSeconds : &lt;span style=&quot;color:#586575&quot;&gt;decimal(6,3)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="FactSession_r7" parent="FactSession" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;color:#636f7e;&quot;&gt;&lt;b&gt;&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/span&gt; &amp;nbsp; SessionCount : &lt;span style=&quot;color:#586575&quot;&gt;int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="375" y="232" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
